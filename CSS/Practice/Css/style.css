@@ -1,0 +1,31 @@
+.Super{
+    padding: 50px;
+    background-color: black;
+}
+
+.Super h1{
+    text-align: center;
+    color: gold;
+    font-weight: bold;
+     }
+
+.Super p{
+   text-align: center;
+    color: gold;
+    font-weight: bold;
+     }
+
+     .Super img{
+        
+        position: relative;
+        left: 380px;
+        border-radius: 300px;
+     }
+
+     .Super a{
+        text-align: center;
+        font-weight: bold;
+        color: gold;
+        text-decoration: none;
+        display: block;
+     }

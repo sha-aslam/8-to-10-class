@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Register Form</title>
+</head>
+<body>
+  <main>
+    <div>
+   <form method="get" action="form2.html" autocomplete="off">
+   <label for="Name">Enter your Name:</label>
+  <input type="text" placeholder="Enter Your Name" maxlength="50" minlength="5" required/> 
+  <br>
+  <br>
+
+   <label for="email">Enter your Email:</label>
+  <input type="email" placeholder="example@gmail.com" required/>
+   <br>
+  <br>
+  
+   <label for="passworrd">Enter your Password:</label>
+  <input type="password" placeholder="Atleast 8 Character" minlength="8" maxlength="20"  required/>
+  <small>(Must Contain 1 Uppercase,Lowercase,Numbers)</small>
+   <br>
+  <br>
+
+   <label for="Age">Enter your Age:</label>
+  <input type="number" placeholder="Example 50" min="16" max="65" required/>
+   <br>
+  <br>
+
+   <label for="DOB">Enter your Date of Birth:</label>
+  <input type="date" required/>
+  <br>
+   <br>
+   
+    <label for="Ph Number">Enter your Mobile Number:</label>
+  <input type="tel" placeholder="1234567890"  required/>
+  <br><br>
+
+   <label for="file">Upload your Resume:</label>
+  <input type="file" accept=".pdf,.doc,.jpeg"  required/>
+  <br><br>
+
+   <label for="Colour">Enter your Colour:</label>
+  <input type="color" required/>
+<br><br>
+
+  <label for="Experience">Experience:</label>
+  <input type="range" min="1" max="20" required/>
+  <br><br>
+
+ <label for="Male">Male:</label>
+  <input type="radio" name="Male" required/>
+   <label for="Female">Female:</label>
+  <input type="radio" name="Male" readonly/>
+  <br><br>
+
+<p>Choose Your Skills</p>
+   <label for="Html">Html</label>
+  <input type="checkbox" name="Skill" required/>
+
+   <label for="java">Java</label>
+  <input type="checkbox" name="Skill" required/>
+
+   <label for="Phython">Phython</label>
+  <input type="checkbox" name="Skill" required/>
+
+  <input type="submit" name="submit" value="Submit">
+  <input type="reset" name="reset" value="Reset">
+  </form>
+  </div>
+</main>
+</body>
+</html>

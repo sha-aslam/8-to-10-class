@@ -1,0 +1,20 @@
+.race{
+    background-color: black;
+    display: flex;
+    color: white;
+    gap: 10px;
+}
+
+.img img{
+    width: 400px;
+    height: 400px;
+    border-radius: 30px;
+}
+
+.content a{
+    background-color:rgba(222, 17, 71, 0.774);
+    color: white;
+    text-decoration: none;
+    border-radius: 20px;
+    padding: 10px;
+}

@@ -1,0 +1,15 @@
+section{
+    background-color: rgb(218, 218, 77);
+    height: 20pxx;
+}
+
+.ani{
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+}
+
+.ani h3{
+    margin: 4px;
+}
+

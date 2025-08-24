@@ -1,0 +1,8 @@
+.box{
+    width: 18%;
+    background-color: brown;
+    color: azure;
+    padding: 10%;
+    margin: 10px;
+    border: 20px;
+}

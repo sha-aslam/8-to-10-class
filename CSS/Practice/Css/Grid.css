@@ -1,0 +1,22 @@
+.grid{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    grid-template-rows: 100px ;
+    column-gap: 20px;
+}
+
+.item{
+    background-color: black;
+    color: white;
+    font-weight: bold;
+    font-size: 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 650px;
+}
+
+.item p{
+    padding: 20px;
+}
