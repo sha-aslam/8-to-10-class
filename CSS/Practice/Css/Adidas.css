@@ -6,13 +6,14 @@ body{
 }
 
 .adi{
-    background-color: rgb(255, 255, 255);
+    background-color: rgb(236, 227, 227);
     padding: 20px;
 }
 
-.das{
-    display: grid;
-    grid-row: inherit;
-    grid-template-rows: repeat();
+.nav p{
+   
+}
 
+.search{
+  
 }

@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>My Portfolio</title>
+<style>
+    * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        font-family: Arial, sans-serif;
+    }
+    body {
+        background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+        color: #fff;
+    }
+    header {
+        text-align: center;
+        padding: 50px 20px;
+    }
+    header img {
+        width: 150px;
+        height: 150px;
+        border-radius: 50%;
+        border: 4px solid #fff;
+        margin-bottom: 15px;
+    }
+    header h1 {
+        font-size: 2.5rem;
+        margin-bottom: 10px;
+    }
+    header p {
+        font-size: 1.2rem;
+        color: #ddd;
+    }
+    nav {
+        display: flex;
+        justify-content: center;
+        background: rgba(255, 255, 255, 0.1);
+        padding: 10px;
+    }
+    nav a {
+        color: #fff;
+        text-decoration: none;
+        margin: 0 15px;
+        font-size: 1rem;
+        transition: color 0.3s;
+    }
+    nav a:hover {
+        color: #ffcc00;
+    }
+    .container {
+        max-width: 1000px;
+        margin: 40px auto;
+        padding: 20px;
+    }
+    section {
+        margin-bottom: 50px;
+    }
+    section h2 {
+        font-size: 2rem;
+        margin-bottom: 20px;
+        border-bottom: 2px solid #ffcc00;
+        display: inline-block;
+        padding-bottom: 5px;
+    }
+    .skills, .projects {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+        gap: 20px;
+    }
+    .card {
+        background: rgba(255, 255, 255, 0.08);
+        padding: 20px;
+        border-radius: 10px;
+        transition: transform 0.3s;
+    }
+    .card:hover {
+        transform: translateY(-10px);
+    }
+    footer {
+        text-align: center;
+        padding: 20px;
+        font-size: 0.9rem;
+        color: #aaa;
+        border-top: 1px solid rgba(255, 255, 255, 0.2);
+    }
+</style>
+</head>
+<body>
+<header>
+    <img src="../Bootstrap/assets/img/Aslam_circle.png" alt="My Photo" >
+    <h1>SHA ASLAM</h1>
+    <p>Web Developer | Designer | Coder</p>
+</header>
+<nav>
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#projects">Projects</a>
+    <a href="#contact">Contact</a>
+</nav>
+<div class="container">
+    <section id="about">
+        <h2>About Me</h2>
+        <p>I am a passionate and enthusiastic web developer with a strong interest in creating responsive and user-friendly websites. As a recent graduate, I have hands-on experience in HTML, CSS and Bootstrap through academic projects and self-learning.
+             I am eager to learn new technologies and contribute to innovative web solutions.</p>
+    </section>
+    <section id="skills">
+        <h2>My Skills</h2>
+        <div class="skills">
+            <div class="card">HTML</div>
+            <div class="card">CSS</div>
+            <div class="card">Bootstrap</div>
+            <div class="card">Git & GitHub</div>
+        </div>
+    </section>
+    <section id="projects">
+        <h2>Projects</h2>
+        <div class="projects">
+            <div class="card">
+                <h3>Portfolio Website</h3>
+                <p>A responsive personal portfolio to showcase my work and skills.</p>
+            </div>
+            <div class="card">
+                <h3>E-commerce Site</h3>
+                <p>An online store built with HTML, CSS, and Bootstrap.</p>
+            </div>
+            <div class="card">
+                <h3>Blog Platform</h3>
+                <p>A blogging site with a clean and modern UI design.</p>
+            </div>
+        </div>
+    </section>
+    <section id="contact">
+        <h2>Contact Me</h2>
+        <p>Email: shaaslam286.com</p>
+        <p>Phone: +91 9790143519</p>
+    </section>
+</div>
+<footer>
+    © 2025 SHA ASLAM. All rights reserved.
+</footer>
+</body>
+</html>
